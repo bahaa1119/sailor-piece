@@ -1,0 +1,75 @@
+{
+  "races": [
+    {
+      "id": "human",
+      "name": "Human",
+      "description": "Balanced race with no special traits but versatile potential.",
+      "bonuses": [],
+      "pvpRating": 5,
+      "pveRating": 5,
+      "farmingRating": 5,
+      "rarity": "Common",
+      "bestUseCases": ["Beginner-friendly", "Balanced builds", "Any playstyle"],
+      "bestPairings": ["Any fruit", "Any bloodline"],
+      "rerollAdvice": "Not recommended to reroll - good starter race",
+      "dataStatus": "sample"
+    },
+    {
+      "id": "fishman",
+      "name": "Fishman",
+      "description": "Aquatic race with swimming advantages and water adaptation.",
+      "bonuses": ["Swim speed +50%", "Water breathing", "Underwater combat bonus"],
+      "pvpRating": 6,
+      "pveRating": 7,
+      "farmingRating": 7,
+      "rarity": "Uncommon",
+      "bestUseCases": ["Ocean exploration", "Water-based maps", "Sustained combat"],
+      "bestPairings": ["Ice Ice", "Goro Goro", "Water-weak fruits"],
+      "rerollAdvice": "Keep if you explore ocean areas frequently",
+      "dataStatus": "sample"
+    },
+    {
+      "id": "mink",
+      "name": "Mink",
+      "description": "Beast race with electro abilities and enhanced speed.",
+      "bonuses": ["Electro damage", "Speed boost +15%", "Lightning resistance"],
+      "pvpRating": 7,
+      "pveRating": 6,
+      "farmingRating": 7,
+      "rarity": "Rare",
+      "bestUseCases": ["Fast-paced PvP", "Speed farming", "Electro builds"],
+      "bestPairings": ["Goro Goro", "Speed-focused fruits"],
+      "rerollAdvice": "Good for aggressive playstyles - worth keeping",
+      "dataStatus": "sample"
+    },
+    {
+      "id": "giant",
+      "name": "Giant",
+      "description": "Large race with high health and strength bonuses.",
+      "bonuses": ["Health +30%", "Damage resistance +10%", "Knockback resistance"],
+      "pvpRating": 8,
+      "pveRating": 8,
+      "farmingRating": 7,
+      "rarity": "Rare",
+      "bestUseCases": ["Tank builds", "Boss fighting", "Survivability focus"],
+      "bestPairings": ["Magma Magma", "Dragon Dragon", "Melee fruits"],
+      "rerollAdvice": "Excellent for tanky builds - highly recommended",
+      "dataStatus": "sample"
+    },
+    {
+      "id": "lunarian",
+      "name": "Lunarian",
+      "description": "Rare race with fire adaptation and defensive prowess.",
+      "bonuses": ["Fire immunity", "Defense boost +20%", "Flame aura (conditional)"],
+      "pvpRating": 9,
+      "pveRating": 8,
+      "farmingRating": 7,
+      "rarity": "Legendary",
+      "bestUseCases": ["High-level PvP", "Fire-heavy zones", "Endgame content"],
+      "bestPairings": ["Magma Magma", "Fire-based fruits", "Dragon Dragon"],
+      "rerollAdvice": "Top-tier race - definitely keep for endgame",
+      "dataStatus": "sample"
+    }
+  ],
+  "note": "Add more races as data becomes available. Set dataStatus to 'verified' when confirmed."
+}

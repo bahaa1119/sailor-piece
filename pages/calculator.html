@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drop/Luck Calculator - Sailor Piece Guide</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-logo">⚓ Sailor Piece Guide</a>
+      <button class="mobile-menu-btn">☰</button>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="fruits.html">Fruits</a></li>
+        <li><a href="races.html">Races</a></li>
+        <li><a href="clans.html">Clans</a></li>
+        <li><a href="bloodlines.html">Bloodlines</a></li>
+        <li><a href="builds.html">Builds</a></li>
+        <li><a href="calculator.html" class="active">Calculator</a></li>
+        <li><a href="gamepasses.html">Gamepasses</a></li>
+        <li><a href="guides.html">Guides</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Content -->
+  <section class="page-section">
+    <div class="page-header">
+      <h1>🎲 Drop/Luck Calculator</h1>
+      <p>Calculate your drop chances with all bonuses applied</p>
+    </div>
+
+    <main class="main-content">
+      <div class="calculator-section">
+        <h2>Calculate Drop Chance</h2>
+        <form id="calc-form">
+          <div class="form-group">
+            <label for="base-chance">Base Drop Chance (%)</label>
+            <input type="number" id="base-chance" step="0.1" min="0" max="100" placeholder="e.g., 0.5 for 0.5%" required>
+            <small style="color: var(--text-secondary); display: block; margin-top: 0.5rem;">
+              The base drop rate of the item without any bonuses.
+            </small>
+          </div>
+
+          <div class="form-group">
+            <label for="luck-multiplier">Luck Multiplier</label>
+            <input type="number" id="luck-multiplier" step="0.1" min="1" value="1" placeholder="e.g., 1.5 for +50% luck">
+            <small style="color: var(--text-secondary); display: block; margin-top: 0.5rem;">
+              Your total luck multiplier from stats and other sources.
+            </small>
+          </div>
+
+          <div class="form-group">
+            <label>Active Bonuses</label>
+            <div class="checkbox-group">
+              <label class="checkbox-item">
+                <input type="checkbox" id="gamepass-bonus">
+                <span>Luck Boost Gamepass (+25%)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="event-bonus">Event Bonus Multiplier</label>
+            <input type="number" id="event-bonus" step="0.1" min="1" value="1" placeholder="e.g., 2 for 2x event">
+            <small style="color: var(--text-secondary); display: block; margin-top: 0.5rem;">
+              Active event bonus multiplier (if any).
+            </small>
+          </div>
+
+          <button type="submit" class="calculate-btn">Calculate</button>
+        </form>
+
+        <div id="calc-result" class="result-box" style="display: none;">
+          <!-- Results will be displayed here -->
+        </div>
+      </div>
+
+      <!-- Drop Tables Reference -->
+      <div class="calculator-section mt-2">
+        <h2>Reference: Estimated Base Drop Rates</h2>
+        <div class="data-grid" style="margin-top: 1rem;">
+          <div class="data-card">
+            <h3>Devil Fruit <span class="rarity-badge rarity-rare">Rare</span></h3>
+            <p>~0.5% base chance from random spawns</p>
+            <small style="color: var(--text-secondary);">Varies by fruit type and location</small>
+          </div>
+          <div class="data-card">
+            <h3>Rare Material <span class="rarity-badge rarity-uncommon">Uncommon</span></h3>
+            <p>~2% base chance from boss drops</p>
+            <small style="color: var(--text-secondary);">Used for crafting and upgrades</small>
+          </div>
+          <div class="data-card">
+            <h3>Legendary Item <span class="rarity-badge rarity-legendary">Legendary</span></h3>
+            <p>~0.1% base chance from raid bosses</p>
+            <small style="color: var(--text-secondary);">Extremely rare, luck highly recommended</small>
+          </div>
+        </div>
+        <p style="color: var(--text-secondary); margin-top: 1rem; font-size: 0.9rem;">
+          <strong>Note:</strong> These rates are estimates based on community data. Actual in-game rates may differ.
+        </p>
+      </div>
+    </main>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Sailor Piece Guide © 2024 | Not affiliated with the game developers</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

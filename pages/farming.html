@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farming Locations Guide - Sailor Piece</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">🏴‍☠️ Sailor Piece Guide</div>
+        <button class="nav-toggle" id="navToggle">☰</button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="fruits.html">Fruits</a></li>
+            <li><a href="races.html">Races</a></li>
+            <li><a href="clans.html">Clans</a></li>
+            <li><a href="bloodlines.html">Bloodlines</a></li>
+            <li><a href="builds.html">Builds</a></li>
+            <li><a href="tierlist.html">Tier List</a></li>
+            <li><a href="bosses.html">Bosses</a></li>
+            <li><a href="farming.html" class="active">Farming</a></li>
+            <li><a href="calculator.html">Calculator</a></li>
+            <li><a href="gamepasses.html">Gamepasses</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="changelog.html">Updates</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="page-header">
+            <h1>🌾 Farming Locations Guide</h1>
+            <p>Find the best spots to level up fast with XP/hour estimates</p>
+        </section>
+
+        <!-- Farming Calculator -->
+        <section class="tool-section">
+            <h2>⚡ XP Efficiency Calculator</h2>
+            <div class="calculator-box">
+                <div class="form-group">
+                    <label for="farmLocation">Select Location:</label>
+                    <select id="farmLocation">
+                        <option value="">-- Choose Location --</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="playerLevel">Your Level:</label>
+                    <input type="number" id="playerLevel" min="1" max="100" placeholder="1-100">
+                </div>
+                <div class="form-group">
+                    <label for="xpBoost">XP Boost (%):</label>
+                    <input type="number" id="xpBoost" min="0" max="200" value="0" placeholder="0-200">
+                </div>
+                <button class="btn btn-primary" onclick="calculateXP()">Calculate</button>
+                
+                <div id="xpResult" class="result-box hidden">
+                    <h3>Estimated XP/Hour</h3>
+                    <div class="xp-stats">
+                        <div class="stat-card">
+                            <span class="stat-label">Base XP/Hour</span>
+                            <span class="stat-value" id="baseXP">-</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">With Boosts</span>
+                            <span class="stat-value" id="boostedXP">-</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Time to Next Level</span>
+                            <span class="stat-value" id="timeToLevel">-</span>
+                        </div>
+                    </div>
+                    <p class="disclaimer">* Estimates based on optimal farming. Actual results may vary.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location List -->
+        <section class="content-section">
+            <h2>All Farming Locations</h2>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="East Blue">East Blue</button>
+                <button class="filter-btn" data-filter="Grand Line">Grand Line</button>
+                <button class="filter-btn" data-filter="Sky Island">Sky Island</button>
+            </div>
+            <div id="farmList" class="card-grid">
+                <!-- Farm cards loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- Submit Data -->
+        <section class="submit-section">
+            <h2>📝 Submit Location Data</h2>
+            <p>Know a better farming spot or have updated XP numbers?</p>
+            <button class="btn btn-primary" onclick="openSubmitModal('farm')">Submit Correction</button>
+        </section>
+    </main>
+
+    <!-- Submit Modal (shared) -->
+    <div id="submitModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeSubmitModal()">&times;</span>
+            <h2>Submit Data Correction</h2>
+            <form id="submitForm">
+                <div class="form-group">
+                    <label for="submitType">Type:</label>
+                    <select id="submitType" required>
+                        <option value="correction">Correction</option>
+                        <option value="new">New Entry</option>
+                        <option value="feedback">General Feedback</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="submitCategory">Category:</label>
+                    <select id="submitCategory" required>
+                        <option value="boss">Boss</option>
+                        <option value="farm">Farming Location</option>
+                        <option value="fruit">Fruit</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="submitDetails">Details:</label>
+                    <textarea id="submitDetails" rows="5" placeholder="Describe the correction or new data..." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="submitContact">Discord/Email (optional):</label>
+                    <input type="text" id="submitContact" placeholder="For follow-up questions">
+                </div>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>⚠️ Some data is sample/unverified. Community contributions welcome!</p>
+        <p>© 2024 Sailor Piece Guide - Fan-made resource</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/farming.js"></script>
+</body>
+</html>

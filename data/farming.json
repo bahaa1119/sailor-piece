@@ -1,0 +1,70 @@
+[
+  {
+    "id": "farm_1",
+    "name": "Shells Town Training Grounds",
+    "location": "East Blue",
+    "minLevel": 1,
+    "maxLevel": 20,
+    "enemies": [
+      { "name": "Marine Recruit", "level": 5, "spawnRate": "High", "xpPerKill": 50 },
+      { "name": "Marine Captain", "level": 15, "spawnRate": "Medium", "xpPerKill": 150 }
+    ],
+    "xpPerHour": 15000,
+    "bestFruits": ["Kilo Kilo", "Spin Spin", "Rocket Rocket"],
+    "bestBuilds": ["Farm Master", "Balanced Hybrid"],
+    "hazards": [],
+    "tips": "Perfect for beginners. Enemies are passive and spawn quickly. Stay in the center for maximum efficiency.",
+    "dataStatus": "sample"
+  },
+  {
+    "id": "farm_2",
+    "name": "Arlong Park",
+    "location": "East Blue",
+    "minLevel": 20,
+    "maxLevel": 40,
+    "enemies": [
+      { "name": "Fishman Thug", "level": 25, "spawnRate": "High", "xpPerKill": 200 },
+      { "name": "Arlong Officer", "level": 35, "spawnRate": "Low", "xpPerKill": 500 }
+    ],
+    "xpPerHour": 28000,
+    "bestFruits": ["Goro Goro", "Ice Ice", "Flame Flame"],
+    "bestBuilds": ["Farm Master", "PvP Brawler"],
+    "hazards": ["Water zones reduce fruit damage"],
+    "tips": "Avoid fighting in water. Fishman Officers drop rare materials. Best farmed with AoE fruits.",
+    "dataStatus": "sample"
+  },
+  {
+    "id": "farm_3",
+    "name": "Grand Line Volcano",
+    "location": "Grand Line",
+    "minLevel": 50,
+    "maxLevel": 80,
+    "enemies": [
+      { "name": "Lava Elemental", "level": 60, "spawnRate": "Medium", "xpPerKill": 800 },
+      { "name": "Volcano Dragon", "level": 75, "spawnRate": "Rare", "xpPerKill": 2500 }
+    ],
+    "xpPerHour": 45000,
+    "bestFruits": ["Ice Ice", "Mizu Mizu", "Phoenix Phoenix"],
+    "bestBuilds": ["Farm Master", "Boss Hunter"],
+    "hazards": ["Lava pools deal DoT", "Eruption zones"],
+    "tips": "Bring ice resistance gear. Volcano Dragons have a 5% chance to drop Titan Core. Watch for eruption warnings.",
+    "dataStatus": "sample"
+  },
+  {
+    "id": "farm_4",
+    "name": "Sky Island Cloud Sea",
+    "location": "Sky Island",
+    "minLevel": 80,
+    "maxLevel": 100,
+    "enemies": [
+      { "name": "Cloud Beast", "level": 85, "spawnRate": "High", "xpPerKill": 1200 },
+      { "name": "God's Knight", "level": 95, "spawnRate": "Very Low", "xpPerKill": 5000 }
+    ],
+    "xpPerHour": 65000,
+    "bestFruits": ["Portal Portal", "Leopard Leopard", "Dragon Dragon"],
+    "bestBuilds": ["Speed Demon", "Farm Master"],
+    "hazards": ["Fall damage", "Lightning strikes"],
+    "tips": "Use mobility fruits to navigate clouds. God's Knights drop mythical materials. Best endgame farming spot.",
+    "dataStatus": "sample"
+  }
+]

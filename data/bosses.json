@@ -1,0 +1,71 @@
+[
+  {
+    "id": "boss_1",
+    "name": "Sea King Alpha",
+    "location": "East Blue Depths",
+    "level": 50,
+    "hp": 50000,
+    "type": "Beast",
+    "mechanics": [
+      "Tail Swipe (Cone AoE)",
+      "Dive Bomb (Telegraphed)",
+      "Enrage at 30% HP"
+    ],
+    "weaknesses": ["Electric", "Light"],
+    "resistances": ["Water", "Physical"],
+    "recommendedFruits": ["Goro Goro", "Magma Magma", "Dragon Dragon"],
+    "recommendedBuilds": ["PvP Brawler", "Balanced Hybrid"],
+    "drops": [
+      { "item": "King's Scale", "chance": 0.05, "rarity": "legendary" },
+      { "item": "Sea King Meat", "chance": 0.20, "rarity": "rare" }
+    ],
+    "strategy": "Stay mobile to avoid Tail Swipe. Use electric fruits during Dive Bomb recovery. Save burst damage for enrage phase.",
+    "dataStatus": "sample"
+  },
+  {
+    "id": "boss_2",
+    "name": "Volcano Titan",
+    "location": "Magma Peak",
+    "level": 75,
+    "hp": 120000,
+    "type": "Elemental",
+    "mechanics": [
+      "Lava Pools (Ground DoT)",
+      "Meteor Shower (Ranged)",
+      "Heat Wave (Knockback)"
+    ],
+    "weaknesses": ["Ice", "Water"],
+    "resistances": ["Fire", "Explosion"],
+    "recommendedFruits": ["Ice Ice", "Mizu Mizu", "Phoenix Phoenix"],
+    "recommendedBuilds": ["Farm Master", "Balanced Hybrid"],
+    "drops": [
+      { "item": "Titan Core", "chance": 0.03, "rarity": "mythical" },
+      { "item": "Obsidian Shard", "chance": 0.15, "rarity": "epic" }
+    ],
+    "strategy": "Use ice fruits to cool lava pools. Dodge Meteor Shower by watching shadows. Heat Wave can be blocked with Armament Haki.",
+    "dataStatus": "sample"
+  },
+  {
+    "id": "raid_1",
+    "name": "Castle Siege",
+    "location": "Marine Fortress",
+    "level": 100,
+    "players": 4,
+    "phases": 3,
+    "mechanics": [
+      "Phase 1: Cannon Barrage",
+      "Phase 2: Admiral Assault",
+      "Phase 3: Buster Call"
+    ],
+    "weaknesses": ["Speed", "Burst Damage"],
+    "resistances": ["Crowd Control"],
+    "recommendedFruits": ["Portal Portal", "Time Time", "Leopard Leopard"],
+    "recommendedBuilds": ["PvP Brawler", "Speed Demon"],
+    "drops": [
+      { "item": "Marine Medal", "chance": 0.10, "rarity": "legendary" },
+      { "item": "Buster Blueprint", "chance": 0.01, "rarity": "mythical" }
+    ],
+    "strategy": "Split team: 2 DPS, 1 Support, 1 Tank. Focus cannons first in Phase 1. Dodge Admiral's ultimate in Phase 2. Survive Buster Call by hiding in Phase 3.",
+    "dataStatus": "sample"
+  }
+]

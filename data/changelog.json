@@ -1,0 +1,87 @@
+[
+  {
+    "id": "update_1",
+    "version": "1.5.0",
+    "date": "2024-01-15",
+    "title": "Haki Overhaul Update",
+    "changes": [
+      {
+        "type": "buff",
+        "target": "Armament Haki",
+        "description": "Increased damage multiplier from 1.5x to 2.0x. Duration extended by 3 seconds."
+      },
+      {
+        "type": "nerf",
+        "target": "Observation Haki",
+        "description": "Dodge window reduced from 0.5s to 0.3s. Cooldown increased by 5 seconds."
+      },
+      {
+        "type": "new",
+        "target": "Conqueror's Haki",
+        "description": "Added new ability: Royal威圧 - Stuns enemies below level 50 for 2 seconds."
+      },
+      {
+        "type": "fix",
+        "target": "Dragon Dragon Fruit",
+        "description": "Fixed bug where transformation didn't apply stat bonuses correctly."
+      }
+    ],
+    "metaImpact": "Armament users now dominate PvP. Observation requires more precise timing. Conqueror's becomes viable for farming.",
+    "dataStatus": "verified"
+  },
+  {
+    "id": "update_2",
+    "version": "1.4.5",
+    "date": "2024-01-01",
+    "title": "New Year Event & Balance Patch",
+    "changes": [
+      {
+        "type": "event",
+        "target": "Lucky Bag Event",
+        "description": "Limited-time event: 2x drop rates for mythical fruits. Runs Jan 1-7."
+      },
+      {
+        "type": "buff",
+        "target": "Ice Ice Fruit",
+        "description": "Ice Age cooldown reduced from 60s to 45s. Freeze duration increased."
+      },
+      {
+        "type": "nerf",
+        "target": "Magma Magma Fruit",
+        "description": "Meteor damage reduced by 15%. Lava pool size decreased."
+      },
+      {
+        "type": "new",
+        "target": "Gear 5 Transformation",
+        "description": "New awakening form for Human race. Requires level 100 and quest completion."
+      }
+    ],
+    "metaImpact": "Ice users rise in PvP rankings. Magma less dominant in boss fights. Gear 5 becomes new endgame goal.",
+    "dataStatus": "verified"
+  },
+  {
+    "id": "update_3",
+    "version": "1.4.0",
+    "date": "2023-12-15",
+    "title": "Raid Expansion Update",
+    "changes": [
+      {
+        "type": "new",
+        "target": "Castle Siege Raid",
+        "description": "New 4-player raid added. Drops Marine Medals and Buster Blueprints."
+      },
+      {
+        "type": "buff",
+        "target": "Portal Portal Fruit",
+        "description": "Portal range increased. Team teleport now allows 4 players instead of 2."
+      },
+      {
+        "type": "nerf",
+        "target": "Time Time Fruit",
+        "description": "Time stop duration reduced from 5s to 3s. Cooldown doubled."
+      }
+    ],
+    "metaImpact": "Support fruits become more valuable for raids. Time users need new strategies. Castle Siege meta still developing.",
+    "dataStatus": "sample"
+  }
+]

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Changelog & Updates - Sailor Piece</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">🏴‍☠️ Sailor Piece Guide</div>
+        <button class="nav-toggle" id="navToggle">☰</button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="fruits.html">Fruits</a></li>
+            <li><a href="races.html">Races</a></li>
+            <li><a href="clans.html">Clans</a></li>
+            <li><a href="bloodlines.html">Bloodlines</a></li>
+            <li><a href="builds.html">Builds</a></li>
+            <li><a href="tierlist.html">Tier List</a></li>
+            <li><a href="bosses.html">Bosses</a></li>
+            <li><a href="farming.html">Farming</a></li>
+            <li><a href="calculator.html">Calculator</a></li>
+            <li><a href="gamepasses.html">Gamepasses</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="changelog.html" class="active">Updates</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="page-header">
+            <h1>📜 Changelog & Updates</h1>
+            <p>Stay updated with the latest game patches and meta changes</p>
+        </section>
+
+        <!-- Latest Update Highlight -->
+        <section class="tool-section">
+            <h2>🔥 Latest Update</h2>
+            <div id="latestUpdate" class="update-card featured">
+                <!-- Loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- All Updates Timeline -->
+        <section class="content-section">
+            <h2>Update History</h2>
+            <div class="timeline" id="updateTimeline">
+                <!-- Updates loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- Meta Impact Summary -->
+        <section class="tool-section">
+            <h2>📊 Current Meta Summary</h2>
+            <div class="meta-summary">
+                <div class="meta-card">
+                    <h4>🏆 Top PvP Fruits</h4>
+                    <ul id="topPvPFruits">
+                        <li>Loading...</li>
+                    </ul>
+                </div>
+                <div class="meta-card">
+                    <h4>🌾 Best Farming Fruits</h4>
+                    <ul id="topFarmFruits">
+                        <li>Loading...</li>
+                    </ul>
+                </div>
+                <div class="meta-card">
+                    <h4>👑 Boss Killing Kings</h4>
+                    <ul id="topBossFruits">
+                        <li>Loading...</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="disclaimer">* Meta based on recent patch data. Subject to change with balance updates.</p>
+        </section>
+
+        <!-- Notify Me -->
+        <section class="submit-section">
+            <h2>🔔 Get Notified</h2>
+            <p>Want to know when new updates drop?</p>
+            <form id="notifyForm" class="notify-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+            <p class="small-text">We'll only send update notifications. No spam.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>⚠️ Some data is sample/unverified. Community contributions welcome!</p>
+        <p>© 2024 Sailor Piece Guide - Fan-made resource</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/changelog.js"></script>
+</body>
+</html>

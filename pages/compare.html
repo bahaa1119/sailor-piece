@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruit Comparison Tool - Sailor Piece</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">🏴‍☠️ Sailor Piece Guide</div>
+        <button class="nav-toggle" id="navToggle">☰</button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="fruits.html">Fruits</a></li>
+            <li><a href="races.html">Races</a></li>
+            <li><a href="clans.html">Clans</a></li>
+            <li><a href="bloodlines.html">Bloodlines</a></li>
+            <li><a href="builds.html">Builds</a></li>
+            <li><a href="tierlist.html">Tier List</a></li>
+            <li><a href="bosses.html">Bosses</a></li>
+            <li><a href="farming.html">Farming</a></li>
+            <li><a href="calculator.html">Calculator</a></li>
+            <li><a href="gamepasses.html">Gamepasses</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="changelog.html">Updates</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="page-header">
+            <h1>⚖️ Fruit Comparison Tool</h1>
+            <p>Compare two fruits side-by-side to find the best choice for your playstyle</p>
+        </section>
+
+        <!-- Comparison Tool -->
+        <section class="tool-section">
+            <h2>Select Fruits to Compare</h2>
+            <div class="comparison-container">
+                <div class="comparison-selectors">
+                    <div class="form-group">
+                        <label for="fruit1">Fruit 1:</label>
+                        <select id="fruit1">
+                            <option value="">-- Select First Fruit --</option>
+                        </select>
+                    </div>
+                    <div class="vs-divider">VS</div>
+                    <div class="form-group">
+                        <label for="fruit2">Fruit 2:</label>
+                        <select id="fruit2">
+                            <option value="">-- Select Second Fruit --</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-large" onclick="compareFruits()">Compare</button>
+            </div>
+
+            <div id="comparisonResult" class="comparison-result hidden">
+                <div class="comparison-grid">
+                    <!-- Fruit 1 Card -->
+                    <div class="compare-card fruit1-card">
+                        <h3 id="fruit1Name">-</h3>
+                        <span class="rarity-badge" id="fruit1Rarity">-</span>
+                        <div class="compare-stats">
+                            <div class="stat-row">
+                                <span class="stat-label">PvP Rating</span>
+                                <div class="stat-bar-container">
+                                    <div class="stat-bar" id="fruit1PvP"></div>
+                                    <span class="stat-value" id="fruit1PvPVal">-</span>
+                                </div>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">PvE Rating</span>
+                                <div class="stat-bar-container">
+                                    <div class="stat-bar" id="fruit1PvE"></div>
+                                    <span class="stat-value" id="fruit1PvEVal">-</span>
+                                </div>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Farming Rating</span>
+                                <div class="stat-bar-container">
+                                    <div class="stat-bar" id="fruit1Farm"></div>
+                                    <span class="stat-value" id="fruit1FarmVal">-</span>
+                                </div>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Bossing Rating</span>
+                                <div class="stat-bar-container">
+                                    <div class="stat-bar" id="fruit1Boss"></div>
+                                    <span class="stat-value" id="fruit1BossVal">-</span>
+                                </div>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Mobility</span>
+                                <div class="stat-bar-container">
+                                    <div class="stat-bar" id="fruit1Mob"></div>
+                                    <span class="stat-value" id="fruit1MobVal">-</span>
+                                </div>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Difficulty</span>
+                                <span class="stat-value" id="fruit1Diff">-</span>
+                            </div>
+                        </div>
+                        <div class="compare-details">
+                            <h4>Strengths</h4>
+                            <ul id="fruit1Strengths"></ul>
+                            <h4>Weaknesses</h4>
+                            <ul id="fruit1Weaknesses"></ul>
+                        </div>
+                    </div>
+
+                    <!-- Winner Indicator -->
+                    <div class="winner-indicator" id="winnerIndicator">
+                        <h3>Winner</h3>
+                        <p id="winnerText">-</p>
+                    </div>
+
+                    <!-- Fruit 2 Card -->
+                    <div class="compare-card fruit2-card">
+                        <h3 id="fruit2Name">-</h3>
+                        <span class="rarity-badge" id="fruit2Rarity">-</span>
+                        <div class="compare-stats">
+                            <div class="stat-row">
+                                <span class="stat-label">PvP Rating</span>
+                                <div class="stat-bar-container">
+                                    <div class="stat-bar" id="fruit2PvP"></div>
+                                    <span class="stat-value" id="fruit2PvPVal">-</span>
+                                </div>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">PvE Rating</span>
+                                <div class="stat-bar-container">
+                                    <div class="stat-bar" id="fruit2PvE"></div>
+                                    <span class="stat-value" id="fruit2PvEVal">-</span>
+                                </div>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Farming Rating</span>
+                                <div class="stat-bar-container">
+                                    <div class="stat-bar" id="fruit2Farm"></div>
+                                    <span class="stat-value" id="fruit2FarmVal">-</span>
+                                </div>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Bossing Rating</span>
+                                <div class="stat-bar-container">
+                                    <div class="stat-bar" id="fruit2Boss"></div>
+                                    <span class="stat-value" id="fruit2BossVal">-</span>
+                                </div>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Mobility</span>
+                                <div class="stat-bar-container">
+                                    <div class="stat-bar" id="fruit2Mob"></div>
+                                    <span class="stat-value" id="fruit2MobVal">-</span>
+                                </div>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Difficulty</span>
+                                <span class="stat-value" id="fruit2Diff">-</span>
+                            </div>
+                        </div>
+                        <div class="compare-details">
+                            <h4>Strengths</h4>
+                            <ul id="fruit2Strengths"></ul>
+                            <h4>Weaknesses</h4>
+                            <ul id="fruit2Weaknesses"></ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="verdict-section">
+                    <h3>🎯 Verdict</h3>
+                    <p id="verdictText"></p>
+                    <div class="recommendation-box">
+                        <h4>Best For:</h4>
+                        <ul id="bestForList"></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Submit Data -->
+        <section class="submit-section">
+            <h2>📝 Submit Fruit Data</h2>
+            <p>Have better stats or want to add a missing fruit?</p>
+            <button class="btn btn-primary" onclick="openSubmitModal('fruit')">Submit Correction</button>
+        </section>
+    </main>
+
+    <!-- Submit Modal (shared) -->
+    <div id="submitModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeSubmitModal()">&times;</span>
+            <h2>Submit Data Correction</h2>
+            <form id="submitForm">
+                <div class="form-group">
+                    <label for="submitType">Type:</label>
+                    <select id="submitType" required>
+                        <option value="correction">Correction</option>
+                        <option value="new">New Entry</option>
+                        <option value="feedback">General Feedback</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="submitCategory">Category:</label>
+                    <select id="submitCategory" required>
+                        <option value="boss">Boss</option>
+                        <option value="farm">Farming Location</option>
+                        <option value="fruit">Fruit</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="submitDetails">Details:</label>
+                    <textarea id="submitDetails" rows="5" placeholder="Describe the correction or new data..." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="submitContact">Discord/Email (optional):</label>
+                    <input type="text" id="submitContact" placeholder="For follow-up questions">
+                </div>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>⚠️ Some data is sample/unverified. Community contributions welcome!</p>
+        <p>© 2024 Sailor Piece Guide - Fan-made resource</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/compare.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "gamepasses": [
+    {
+      "id": "luck-boost",
+      "name": "Luck Boost",
+      "description": "Increases drop luck by a percentage, improving rare item chances.",
+      "bonus": "+25% Luck",
+      "price": "400 Robux",
+      "recommended": true,
+      "priority": "High",
+      "bestFor": ["Farming rare items", "Devil Fruit hunting", "Material grinding"],
+      "valueRating": 9,
+      "dataStatus": "sample"
+    },
+    {
+      "id": "double-stats",
+      "name": "Double Stats",
+      "description": "Doubles stat points gained on level up for faster progression.",
+      "bonus": "2x Stat Points",
+      "price": "800 Robux",
+      "recommended": true,
+      "priority": "High",
+      "bestFor": ["New accounts", "Alt accounts", "Speed leveling"],
+      "valueRating": 10,
+      "dataStatus": "sample"
+    },
+    {
+      "id": "fast-boat",
+      "name": "Fast Boat",
+      "description": "Increases boat travel speed for quicker ocean traversal.",
+      "bonus": "+50% Boat Speed",
+      "price": "200 Robux",
+      "recommended": false,
+      "priority": "Low",
+      "bestFor": ["Ocean exploration", "Casual players"],
+      "valueRating": 4,
+      "dataStatus": "sample"
+    },
+    {
+      "id": "extra-storage",
+      "name": "Extra Storage",
+      "description": "Additional inventory slots for storing more items.",
+      "bonus": "+20 Slots",
+      "price": "300 Robux",
+      "recommended": false,
+      "priority": "Medium",
+      "bestFor": ["Collectors", "Long grinding sessions"],
+      "valueRating": 5,
+      "dataStatus": "sample"
+    },
+    {
+      "id": "permanent-stat-reset",
+      "name": "Permanent Stat Reset",
+      "description": "Allows unlimited stat resets to experiment with builds.",
+      "bonus": "Unlimited Resets",
+      "price": "600 Robux",
+      "recommended": true,
+      "priority": "Medium",
+      "bestFor": ["Build testing", "Endgame optimization", "Alts"],
+      "valueRating": 7,
+      "dataStatus": "sample"
+    }
+  ],
+  "note": "Prices and bonuses may vary. Verify current values in-game. Set dataStatus to 'verified' when confirmed."
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boss & Raid Guide - Sailor Piece</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">🏴‍☠️ Sailor Piece Guide</div>
+        <button class="nav-toggle" id="navToggle">☰</button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="fruits.html">Fruits</a></li>
+            <li><a href="races.html">Races</a></li>
+            <li><a href="clans.html">Clans</a></li>
+            <li><a href="bloodlines.html">Bloodlines</a></li>
+            <li><a href="builds.html">Builds</a></li>
+            <li><a href="tierlist.html">Tier List</a></li>
+            <li><a href="bosses.html" class="active">Bosses</a></li>
+            <li><a href="farming.html">Farming</a></li>
+            <li><a href="calculator.html">Calculator</a></li>
+            <li><a href="gamepasses.html">Gamepasses</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="changelog.html">Updates</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="page-header">
+            <h1>⚔️ Boss & Raid Guide</h1>
+            <p>Strategies, drops, and counter picks for all bosses and raids</p>
+        </section>
+
+        <!-- Counter Picker Tool -->
+        <section class="tool-section">
+            <h2>🎯 Counter Picker</h2>
+            <div class="counter-picker">
+                <div class="form-group">
+                    <label for="bossSelect">Select Boss/Raid:</label>
+                    <select id="bossSelect">
+                        <option value="">-- Choose a Boss --</option>
+                    </select>
+                </div>
+                <div id="counterResult" class="counter-result hidden">
+                    <h3>Recommended Counters</h3>
+                    <div class="counter-grid">
+                        <div class="counter-card">
+                            <h4>🍇 Best Fruits</h4>
+                            <ul id="counterFruits"></ul>
+                        </div>
+                        <div class="counter-card">
+                            <h4>⚔️ Best Builds</h4>
+                            <ul id="counterBuilds"></ul>
+                        </div>
+                        <div class="counter-card">
+                            <h4>💡 Strategy</h4>
+                            <p id="counterStrategy"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Boss List -->
+        <section class="content-section">
+            <h2>All Bosses & Raids</h2>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="boss">Bosses</button>
+                <button class="filter-btn" data-filter="raid">Raids</button>
+            </div>
+            <div id="bossList" class="card-grid">
+                <!-- Boss cards loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- Submit Data -->
+        <section class="submit-section">
+            <h2>📝 Submit Boss Data</h2>
+            <p>Found incorrect info or want to add a new boss?</p>
+            <button class="btn btn-primary" onclick="openSubmitModal('boss')">Submit Correction</button>
+        </section>
+    </main>
+
+    <!-- Submit Modal -->
+    <div id="submitModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeSubmitModal()">&times;</span>
+            <h2>Submit Data Correction</h2>
+            <form id="submitForm">
+                <div class="form-group">
+                    <label for="submitType">Type:</label>
+                    <select id="submitType" required>
+                        <option value="correction">Correction</option>
+                        <option value="new">New Entry</option>
+                        <option value="feedback">General Feedback</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="submitCategory">Category:</label>
+                    <select id="submitCategory" required>
+                        <option value="boss">Boss</option>
+                        <option value="farm">Farming Location</option>
+                        <option value="fruit">Fruit</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="submitDetails">Details:</label>
+                    <textarea id="submitDetails" rows="5" placeholder="Describe the correction or new data..." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="submitContact">Discord/Email (optional):</label>
+                    <input type="text" id="submitContact" placeholder="For follow-up questions">
+                </div>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>⚠️ Some data is sample/unverified. Community contributions welcome!</p>
+        <p>© 2024 Sailor Piece Guide - Fan-made resource</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/bosses.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+{
+  "bloodlines": [
+    {
+      "id": "conquerors-haki",
+      "name": "Conqueror's Haki",
+      "description": "Rare ability to dominate others and impose your will on the weak.",
+      "bonuses": ["Stun chance +10%", "Damage boost vs weak enemies +25%", "Crowd control"],
+      "rarity": "Legendary",
+      "pvpRating": 9,
+      "pveRating": 8,
+      "farmingRating": 7,
+      "bestUseCases": ["Crowd control", "PvP dominance", "Weak enemy clearing"],
+      "bestPairings": ["Dragon Dragon", "Goro Goro", "Celestial Dragon"],
+      "rerollAdvice": "Top-tier for PvP - highly recommended to keep",
+      "dataStatus": "sample"
+    },
+    {
+      "id": "armament-haki",
+      "name": "Armament Haki",
+      "description": "Hardening ability that enhances defense and allows hitting Logia users.",
+      "bonuses": ["Defense +20%", "Logia counter", "Damage reduction +15%"],
+      "rarity": "Rare",
+      "pvpRating": 8,
+      "pveRating": 8,
+      "farmingRating": 7,
+      "bestUseCases": ["Tank builds", "Logia hunting", "Survivability"],
+      "bestPairings": ["Magma Magma", "Dragon Dragon", "Giant race"],
+      "rerollAdvice": "Essential for endgame - definitely keep",
+      "dataStatus": "sample"
+    },
+    {
+      "id": "observation-haki",
+      "name": "Observation Haki",
+      "description": "Future sight ability that enhances awareness and evasion.",
+      "bonuses": ["Dodge chance +15%", "Enemy detection", "Reaction time boost"],
+      "rarity": "Rare",
+      "pvpRating": 8,
+      "pveRating": 7,
+      "farmingRating": 6,
+      "bestUseCases": ["Evasion builds", "PvP duels", "Boss mechanics"],
+      "bestPairings": ["Ice Ice", "Goro Goro", "Mink race"],
+      "rerollAdvice": "Great for skilled players - worth keeping",
+      "dataStatus": "sample"
+    },
+    {
+      "id": "awakening",
+      "name": "Devil Fruit Awakening",
+      "description": "Awakened fruit power that unlocks new abilities and enhancements.",
+      "bonuses": ["Ability enhancement +30%", "New moves unlocked", "AOE expansion"],
+      "rarity": "Mythical",
+      "pvpRating": 10,
+      "pveRating": 10,
+      "farmingRating": 9,
+      "bestUseCases": ["Endgame content", "Maximum damage", "All playstyles"],
+      "bestPairings": ["Any top-tier fruit", "Dragon Dragon", "Magma Magma"],
+      "rerollAdvice": "Best bloodline in game - never reroll",
+      "dataStatus": "sample"
+    },
+    {
+      "id": "none",
+      "name": "No Bloodline",
+      "description": "No awakened bloodline active.",
+      "bonuses": [],
+      "rarity": "Common",
+      "pvpRating": 3,
+      "pveRating": 4,
+      "farmingRating": 4,
+      "bestUseCases": ["Early game", "Placeholder"],
+      "bestPairings": ["Any"],
+      "rerollAdvice": "Reroll when possible - bloodlines are essential",
+      "dataStatus": "verified"
+    }
+  ],
+  "note": "Add more bloodlines as data becomes available. Set dataStatus to 'verified' when confirmed."
+}
