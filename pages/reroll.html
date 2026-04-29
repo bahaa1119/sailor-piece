@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reroll Calculator - Sailor Piece Guide</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="reroll">
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo">⚓ Sailor Piece</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="fruits.html">Fruits</a></li>
+        <li><a href="races.html">Races</a></li>
+        <li><a href="clans.html">Clans</a></li>
+        <li><a href="bloodlines.html">Bloodlines</a></li>
+        <li><a href="builds.html">Builds</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="gamepasses.html">Gamepasses</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="tierlist.html">Tier List</a></li>
+      </ul>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container">
+    <section class="page-header">
+      <h1>🎲 Reroll Budget Calculator</h1>
+      <p>Calculate how many rerolls you can afford and your odds of getting target fruits</p>
+    </section>
+
+    <div class="calculator-grid">
+      <!-- Input Section -->
+      <section class="calc-input-section">
+        <form id="reroll-form" class="calc-form">
+          <div class="form-group">
+            <label for="total-beli">Total Beli Available</label>
+            <input type="number" id="total-beli" placeholder="e.g., 10000000" min="0">
+          </div>
+
+          <div class="form-group">
+            <label for="reroll-cost">Cost Per Reroll</label>
+            <input type="number" id="reroll-cost" placeholder="e.g., 50000" min="0" value="50000">
+          </div>
+
+          <div class="form-group">
+            <label for="target-fruits">Target Fruits (select multiple)</label>
+            <select id="target-fruits" multiple size="6">
+              <!-- Populated dynamically -->
+            </select>
+            <small>Hold Ctrl/Cmd to select multiple</small>
+          </div>
+
+          <div class="form-group">
+            <label for="luck-boost">Luck Boost Active?</label>
+            <select id="luck-boost">
+              <option value="1">No Boost</option>
+              <option value="1.2">+20% Luck</option>
+              <option value="1.5">+50% Luck</option>
+              <option value="2">+100% Luck (Max)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="base-rate">Base Rate for Target (%)</label>
+            <input type="number" id="base-rate" placeholder="e.g., 0.5" step="0.1" min="0" max="100" value="0.5">
+            <small>Individual fruit spawn rate (check game data)</small>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Calculate</button>
+        </form>
+      </section>
+
+      <!-- Results Section -->
+      <section class="calc-results-section">
+        <div id="reroll-results" class="results-display">
+          <div class="result-card">
+            <h3>Total Rerolls Possible</h3>
+            <div class="big-stat" id="total-rerolls">-</div>
+          </div>
+
+          <div class="result-card">
+            <h3>Chance to Get Target(s)</h3>
+            <div class="big-stat" id="success-chance">-</div>
+            <small id="chance-details"></small>
+          </div>
+
+          <div class="result-card">
+            <h3>Expected Attempts Until Success</h3>
+            <div class="big-stat" id="expected-attempts">-</div>
+          </div>
+
+          <div class="result-card warning-card">
+            <h3>Remaining Beli After All Rerolls</h3>
+            <div class="big-stat" id="remaining-beli">-</div>
+          </div>
+        </div>
+
+        <div class="reroll-tips">
+          <h3>💡 Reroll Tips</h3>
+          <ul>
+            <li>Focus on 1-3 target fruits for better odds</li>
+            <li>Luck boosts significantly improve chances</li>
+            <li>Set a budget limit before starting</li>
+            <li>Consider trading vs rerolling for rare fruits</li>
+            <li>Event periods may have increased rates</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <!-- Probability Table -->
+    <section class="probability-table">
+      <h3>Quick Reference: Success Probability by Attempts</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Attempts</th>
+            <th>0.5% Base Rate</th>
+            <th>1% Base Rate</th>
+            <th>2% Base Rate</th>
+            <th>5% Base Rate</th>
+          </tr>
+        </thead>
+        <tbody id="probability-tbody">
+          <!-- Populated dynamically -->
+        </tbody>
+      </table>
+    </section>
+
+    <div class="data-disclaimer">
+      <p>⚠️ <strong>Estimates Only:</strong> Actual game rates may differ. This calculator uses probability theory but cannot guarantee results. Always gamble responsibly!</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Sailor Piece Guide - Community Resource</p>
+      <p class="disclaimer">Not affiliated with the game developers. Data is community-sourced and may contain inaccuracies.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/reroll.js"></script>
+</body>
+</html>

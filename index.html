@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sailor Piece Guide - Fruits, Races, Builds & More</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">⚓ Sailor Piece Guide</a>
+      <button class="mobile-menu-btn">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="pages/fruits.html">Fruits</a></li>
+        <li><a href="pages/races.html">Races</a></li>
+        <li><a href="pages/clans.html">Clans</a></li>
+        <li><a href="pages/bloodlines.html">Bloodlines</a></li>
+        <li><a href="pages/builds.html">Builds</a></li>
+        <li><a href="pages/tierlist.html">Tier List</a></li>
+        <li><a href="pages/bosses.html">Bosses</a></li>
+        <li><a href="pages/farming.html">Farming</a></li>
+        <li><a href="pages/compare.html">Compare</a></li>
+        <li><a href="pages/calculator.html">Calculator</a></li>
+        <li><a href="pages/gamepasses.html">Gamepasses</a></li>
+        <li><a href="pages/guides.html">Guides</a></li>
+        <li><a href="pages/changelog.html">Updates</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>SAILOR PIECE GUIDE</h1>
+    <p>Your ultimate resource for Devil Fruits, Races, Clans, Bloodlines, optimal builds, and progression tips. Master the seas with data-driven strategies!</p>
+    
+    <!-- Quick Actions -->
+    <div class="quick-actions">
+      <a href="pages/tierlist.html" class="action-btn primary">
+        <span class="icon">🏆</span>
+        <span>Fruit Tier List</span>
+      </a>
+      <a href="pages/fruits.html" class="action-btn">
+        <span class="icon">🍇</span>
+        <span>Find Best Fruit</span>
+      </a>
+      <a href="pages/reroll.html" class="action-btn">
+        <span class="icon">🎲</span>
+        <span>Reroll Calculator</span>
+      </a>
+      <a href="pages/builds.html" class="action-btn">
+        <span class="icon">⚔️</span>
+        <span>Build Planner</span>
+      </a>
+      <a href="pages/calculator.html" class="action-btn">
+        <span class="icon">📊</span>
+        <span>Drop Calculator</span>
+      </a>
+      <a href="pages/progression.html" class="action-btn">
+        <span class="icon">🗺️</span>
+        <span>Progression Guide</span>
+      </a>
+      <a href="pages/gamepasses.html" class="action-btn">
+        <span class="icon">💎</span>
+        <span>Gamepass Value</span>
+      </a>
+    </div>
+    
+    <!-- Search Bar -->
+    <div class="search-container">
+      <input type="text" id="search-input" class="search-input" placeholder="Search for fruits, races, builds, bloodlines...">
+    </div>
+    <div id="search-results" class="data-grid"></div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <h2 style="text-align: center; color: var(--text-secondary); margin-bottom: 1rem; font-size: 1.8rem;">Browse Categories</h2>
+
+    <div class="categories-grid">
+      <a href="pages/fruits.html" class="category-card">
+        <div class="category-icon">🍇</div>
+        <h3>Devil Fruits</h3>
+        <p>Discover all devil fruits with detailed stats, rarities, ratings, and best uses for PvP, PvE, and farming.</p>
+      </a>
+
+      <a href="pages/races.html" class="category-card">
+        <div class="category-icon">👤</div>
+        <h3>Races</h3>
+        <p>Learn about different races, their unique bonuses, best pairings, and reroll recommendations.</p>
+      </a>
+
+      <a href="pages/clans.html" class="category-card">
+        <div class="category-icon">🏛️</div>
+        <h3>Clans</h3>
+        <p>Explore clan lineages, their special perks, use cases, and optimal fruit combinations.</p>
+      </a>
+
+      <a href="pages/bloodlines.html" class="category-card">
+        <div class="category-icon">💪</div>
+        <h3>Bloodlines</h3>
+        <p>Master Haki types and awakening powers to dominate your enemies with enhanced abilities.</p>
+      </a>
+
+      <a href="pages/builds.html" class="category-card">
+        <div class="category-icon">⚔️</div>
+        <h3>Builds</h3>
+        <p>Find optimal stat distributions and character combinations for any playstyle and content.</p>
+      </a>
+
+      <a href="pages/calculator.html" class="category-card">
+        <div class="category-icon">🎲</div>
+        <h3>Drop Calculator</h3>
+        <p>Calculate your drop chances with luck bonuses, gamepasses, and event multipliers.</p>
+      </a>
+
+      <a href="pages/gamepasses.html" class="category-card">
+        <div class="category-icon">🎮</div>
+        <h3>Gamepasses</h3>
+        <p>Review available gamepasses with value ratings and purchase recommendations.</p>
+      </a>
+
+      <a href="pages/guides.html" class="category-card">
+        <div class="category-icon">📖</div>
+        <h3>Guides</h3>
+        <p>Read beginner tips, farming strategies, PvP guides, and progression roadmaps.</p>
+      </a>
+
+      <a href="pages/bosses.html" class="category-card">
+        <div class="category-icon">⚔️</div>
+        <h3>Bosses & Raids</h3>
+        <p>Strategies, drop tables, and counter picks for all bosses and raid encounters.</p>
+      </a>
+
+      <a href="pages/farming.html" class="category-card">
+        <div class="category-icon">🌾</div>
+        <h3>Farming Locations</h3>
+        <p>Find the best spots to level up fast with XP/hour estimates and enemy info.</p>
+      </a>
+
+      <a href="pages/compare.html" class="category-card">
+        <div class="category-icon">⚖️</div>
+        <h3>Fruit Comparison</h3>
+        <p>Compare two fruits side-by-side to find the best choice for your playstyle.</p>
+      </a>
+
+      <a href="pages/changelog.html" class="category-card">
+        <div class="category-icon">📜</div>
+        <h3>Changelog</h3>
+        <p>Stay updated with the latest game patches, meta changes, and balance updates.</p>
+      </a>
+    </div>
+
+    <!-- Featured Top Fruits -->
+    <section class="mt-2">
+      <h2 style="color: var(--accent-color); text-align: center; margin: 3rem 0 1.5rem; font-size: 1.8rem;">🔥 Top Rated Fruits</h2>
+      <div id="featured-fruits" class="data-grid"></div>
+    </section>
+
+    <!-- Quick Build Planner Preview -->
+    <section class="planner-section mt-2">
+      <h2 style="color: var(--accent-color); text-align: center; margin-bottom: 1.5rem; font-size: 1.8rem;">⚡ Quick Build Planner</h2>
+      <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">
+        Select your components to get instant build analysis with scores and recommendations.
+      </p>
+      <form id="planner-form" class="planner-grid">
+        <div class="form-group">
+          <label for="plan-fruit">Select Fruit</label>
+          <select id="plan-fruit" required>
+            <option value="">Choose a fruit...</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="plan-race">Select Race</label>
+          <select id="plan-race" required>
+            <option value="">Choose a race...</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="plan-clan">Select Clan</label>
+          <select id="plan-clan">
+            <option value="">Choose a clan...</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="plan-bloodline">Select Bloodline</label>
+          <select id="plan-bloodline">
+            <option value="">Choose a bloodline...</option>
+          </select>
+        </div>
+        <div class="form-group" style="display: flex; align-items: flex-end;">
+          <button type="submit" class="calculate-btn">Analyze Build</button>
+        </div>
+      </form>
+      <div id="plan-result" class="plan-result"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Sailor Piece Guide © 2024 | Not affiliated with the game developers</p>
+    <p style="margin-top: 0.5rem; font-size: 0.9rem;">
+      <span style="color: var(--warning);">⚠️</span> 
+      Data is community-sourced and marked as "Sample" until verified. Some values may not be 100% accurate.
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

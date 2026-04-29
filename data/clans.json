@@ -1,0 +1,61 @@
+{
+  "clans": [
+    {
+      "id": "d-clan",
+      "name": "D. Clan",
+      "description": "Mysterious clan with inherited will that shakes the world.",
+      "bonuses": ["Luck +10%", "Special event access", "Story progression bonus"],
+      "rarity": "Legendary",
+      "pvpRating": 7,
+      "pveRating": 8,
+      "farmingRating": 8,
+      "bestUseCases": ["Luck-based farming", "Event content", "Story modes"],
+      "bestPairings": ["Goro Goro", "Dragon Dragon", "Observation Haki"],
+      "rerollAdvice": "Excellent all-around clan - keep for luck bonuses",
+      "dataStatus": "sample"
+    },
+    {
+      "id": "celestial-dragon",
+      "name": "Celestial Dragon",
+      "description": "World Noble lineage with supreme authority and privileges.",
+      "bonuses": ["Status immunity", "Trading bonus +25%", "NPC respect bonus"],
+      "rarity": "Mythical",
+      "pvpRating": 6,
+      "pveRating": 7,
+      "farmingRating": 9,
+      "bestUseCases": ["Trading-focused gameplay", "Economy builds", "Social gameplay"],
+      "bestPairings": ["Any Logia", "Conqueror's Haki", "Rare fruits"],
+      "rerollAdvice": "Best for economy/trading - niche but powerful",
+      "dataStatus": "sample"
+    },
+    {
+      "id": "germa",
+      "name": "Germa",
+      "description": "Scientific military family with genetic enhancements.",
+      "bonuses": ["Tech boost +15%", "Raid damage +10%", "Science lab access"],
+      "rarity": "Rare",
+      "pvpRating": 8,
+      "pveRating": 9,
+      "farmingRating": 7,
+      "bestUseCases": ["Raid content", "Boss fighting", "Tech-based builds"],
+      "bestPairings": ["Magma Magma", "Bara Bara", "Armament Haki"],
+      "rerollAdvice": "Great for raid-focused players - recommended",
+      "dataStatus": "sample"
+    },
+    {
+      "id": "kuja",
+      "name": "Kuja",
+      "description": "Warrior women tribe with exceptional combat prowess.",
+      "bonuses": ["Melee damage +15%", "Bow mastery", "Agility boost"],
+      "rarity": "Rare",
+      "pvpRating": 8,
+      "pveRating": 7,
+      "farmingRating": 6,
+      "bestUseCases": ["Melee builds", "PvP duels", "Agility-focused gameplay"],
+      "bestPairings": ["Melee fruits", "Observation Haki", "Speed builds"],
+      "rerollAdvice": "Good for melee specialists - situational",
+      "dataStatus": "sample"
+    }
+  ],
+  "note": "Add more clans as data becomes available. Set dataStatus to 'verified' when confirmed."
+}

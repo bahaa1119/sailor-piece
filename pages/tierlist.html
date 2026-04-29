@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruit Tier List - Sailor Piece Guide</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="tierlist">
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo">⚓ Sailor Piece</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="fruits.html">Fruits</a></li>
+        <li><a href="races.html">Races</a></li>
+        <li><a href="clans.html">Clans</a></li>
+        <li><a href="bloodlines.html">Bloodlines</a></li>
+        <li><a href="builds.html">Builds</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="gamepasses.html">Gamepasses</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="tierlist.html" class="active">Tier List</a></li>
+      </ul>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container">
+    <section class="page-header">
+      <h1>🍇 Fruit Tier List</h1>
+      <p>Ranked by overall effectiveness in PvP, PvE, and farming</p>
+    </section>
+
+    <!-- Tier Filters -->
+    <section class="tier-filters">
+      <button class="filter-btn active" data-tier="all">All</button>
+      <button class="filter-btn" data-tier="S">S Tier</button>
+      <button class="filter-btn" data-tier="A">A Tier</button>
+      <button class="filter-btn" data-tier="B">B Tier</button>
+      <button class="filter-btn" data-tier="C">C Tier</button>
+      <button class="filter-btn" data-tier="D">D Tier</button>
+    </section>
+
+    <!-- Mode Filters -->
+    <section class="mode-filters">
+      <label>
+        <input type="checkbox" id="filter-pvp" checked> PvP Focus
+      </label>
+      <label>
+        <input type="checkbox" id="filter-pve" checked> PvE Focus
+      </label>
+      <label>
+        <input type="checkbox" id="filter-farm" checked> Farming Focus
+      </label>
+    </section>
+
+    <!-- Tier List Display -->
+    <section class="tier-list-container">
+      <div id="tier-list-content">
+        <!-- Dynamically populated -->
+      </div>
+    </section>
+
+    <!-- Legend -->
+    <section class="tier-legend">
+      <h3>Tier Legend</h3>
+      <div class="legend-grid">
+        <div class="legend-item tier-s">
+          <span class="tier-badge">S</span>
+          <span>God Tier - Must have, game-changing</span>
+        </div>
+        <div class="legend-item tier-a">
+          <span class="tier-badge">A</span>
+          <span>Excellent - Top picks for most builds</span>
+        </div>
+        <div class="legend-item tier-b">
+          <span class="tier-badge">B</span>
+          <span>Good - Solid choices, situational</span>
+        </div>
+        <div class="legend-item tier-c">
+          <span class="tier-badge">C</span>
+          <span>Average - Viable but outclassed</span>
+        </div>
+        <div class="legend-item tier-d">
+          <span class="tier-badge">D</span>
+          <span>Weak - Avoid or replace early</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="data-disclaimer">
+      <p>⚠️ <strong>Sample Data:</strong> Tier rankings are estimates based on sample data. Actual performance may vary. Community feedback welcome!</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Sailor Piece Guide - Community Resource</p>
+      <p class="disclaimer">Not affiliated with the game developers. Data is community-sourced and may contain inaccuracies.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/tierlist.js"></script>
+</body>
+</html>

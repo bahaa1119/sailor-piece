@@ -1,0 +1,65 @@
+{
+  "builds": [
+    {
+      "id": "pvp-brawler",
+      "name": "PvP Brawler",
+      "description": "Close-combat focused build for arena fights.",
+      "fruit": "Magma Magma",
+      "race": "Giant",
+      "clan": "D. Clan",
+      "bloodline": "Armament Haki",
+      "stats": {
+        "melee": 50,
+        "defense": 40,
+        "devilFruit": 30,
+        "haki": 20
+      },
+      "pvpValue": 9,
+      "pveValue": 6,
+      "farmingValue": 5,
+      "strengths": ["High burst damage", "Tanky", "Good stun"],
+      "weaknesses": ["Low mobility", "Range vulnerable"]
+    },
+    {
+      "id": "farm-master",
+      "name": "Farm Master",
+      "description": "Optimized for grinding and leveling.",
+      "fruit": "Goro Goro",
+      "race": "Mink",
+      "clan": "Germa",
+      "bloodline": "Observation Haki",
+      "stats": {
+        "melee": 20,
+        "defense": 20,
+        "devilFruit": 50,
+        "haki": 30
+      },
+      "pvpValue": 6,
+      "pveValue": 9,
+      "farmingValue": 10,
+      "strengths": ["Fast clear speed", "AOE damage", "Mobility"],
+      "weaknesses": ["Squishy", "Haki dependent"]
+    },
+    {
+      "id": "balanced-hybrid",
+      "name": "Balanced Hybrid",
+      "description": "Versatile build for all content.",
+      "fruit": "Ice Ice",
+      "race": "Fishman",
+      "clan": "unknown",
+      "bloodline": "Conqueror's Haki",
+      "stats": {
+        "melee": 30,
+        "defense": 30,
+        "devilFruit": 30,
+        "haki": 30
+      },
+      "pvpValue": 7,
+      "pveValue": 7,
+      "farmingValue": 7,
+      "strengths": ["Versatile", "Good crowd control"],
+      "weaknesses": ["Jack of all trades, master of none"]
+    }
+  ],
+  "note": "Builds are suggestions. Adjust based on playstyle and updates."
+}

@@ -1,0 +1,35 @@
+{
+  "drops": [
+    {
+      "id": "devil-fruit",
+      "name": "Devil Fruit",
+      "baseChance": 0.5,
+      "luckAffected": true,
+      "location": "Random spawn",
+      "notes": "Base chance may vary by fruit type"
+    },
+    {
+      "id": "rare-material",
+      "name": "Rare Material",
+      "baseChance": 2.0,
+      "luckAffected": true,
+      "location": "Boss drops",
+      "notes": "Used for crafting and upgrades"
+    },
+    {
+      "id": "legendary-item",
+      "name": "Legendary Item",
+      "baseChance": 0.1,
+      "luckAffected": true,
+      "location": "Raid bosses",
+      "notes": "Extremely rare drop"
+    }
+  ],
+  "luckMultipliers": {
+    "base": 1.0,
+    "luckBoostGamepass": 1.25,
+    "dClanBonus": 1.10,
+    "eventBonus": "varies"
+  },
+  "note": "Drop rates are estimates. Actual rates may differ."
+}

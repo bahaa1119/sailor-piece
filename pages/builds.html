@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Builds - Sailor Piece Guide</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="builds">
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-logo">⚓ Sailor Piece Guide</a>
+      <button class="mobile-menu-btn">☰</button>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="fruits.html">Fruits</a></li>
+        <li><a href="races.html">Races</a></li>
+        <li><a href="clans.html">Clans</a></li>
+        <li><a href="bloodlines.html">Bloodlines</a></li>
+        <li><a href="builds.html" class="active">Builds</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="gamepasses.html">Gamepasses</a></li>
+        <li><a href="guides.html">Guides</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Content -->
+  <section class="page-section">
+    <div class="page-header">
+      <h1>⚔️ Builds</h1>
+      <p>Optimal stat distributions and character combinations</p>
+    </div>
+
+    <main class="main-content">
+      <div id="data-grid" class="data-grid">
+        <!-- Data cards loaded by JavaScript -->
+      </div>
+
+      <!-- Full Build Planner -->
+      <section class="planner-section mt-2">
+        <h2 style="color: var(--accent-color); text-align: center; margin-bottom: 1.5rem;">Build Planner Tool</h2>
+        <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">
+          Select your desired components to get a personalized build analysis with scores and suggestions.
+        </p>
+        <form id="planner-form" class="planner-grid">
+          <div class="form-group">
+            <label for="plan-fruit">Select Fruit</label>
+            <select id="plan-fruit" required>
+              <option value="">Choose a fruit...</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="plan-race">Select Race</label>
+            <select id="plan-race" required>
+              <option value="">Choose a race...</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="plan-clan">Select Clan</label>
+            <select id="plan-clan">
+              <option value="">Choose a clan...</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="plan-bloodline">Select Bloodline</label>
+            <select id="plan-bloodline">
+              <option value="">Choose a bloodline...</option>
+            </select>
+          </div>
+          <div class="form-group" style="display: flex; align-items: flex-end;">
+            <button type="submit" class="calculate-btn">Analyze Build</button>
+          </div>
+        </form>
+        <div id="plan-result" class="plan-result"></div>
+      </section>
+    </main>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Sailor Piece Guide © 2024 | Not affiliated with the game developers</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
